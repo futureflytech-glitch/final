@@ -1,4 +1,8 @@
+
 import React, { useState, useEffect, useRef } from 'react';
+import techImg from "../assets/images/tech.jpg";
+import aviationImg from "../assets/images/aviation.jpg";
+import logoImg from "../assets/images/future-fly-logo.jpg";
 import { 
   Plane, Cpu, Star, Database, Code, Mail, Phone, MapPin, 
   Building, GraduationCap, Award, Briefcase, Users, UsersRound, 
@@ -285,7 +289,7 @@ export default function App() {
             >
               <div className="absolute inset-0 z-0">
                 <img 
-                  src="/src/assets/images/tech_developer_glowing_1781353525136.jpg" 
+                  src={techImg}
                   alt="Programmer glowing graphics" 
                   className="w-full h-full object-cover opacity-5 filter grayscale contrast-125"
                   referrerPolicy="no-referrer"
@@ -358,7 +362,7 @@ export default function App() {
             >
               <div className="absolute inset-0 z-0">
                 <img 
-                  src="/src/assets/images/aviation_crew_smiling_1781353542470.jpg" 
+                  src={aviationImg}
                   alt="Aviation crew smiles" 
                   className="w-full h-full object-cover opacity-5 filter grayscale contrast-125"
                   referrerPolicy="no-referrer"
