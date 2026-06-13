@@ -1,0 +1,6 @@
+{
+  "name": "Future Fly Tech",
+  "description": "Launch a Future-Proof Career in Technology or Industry. Industry-focused training in technology, aviation, hospitality, and service industries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
