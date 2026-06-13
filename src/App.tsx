@@ -1,8 +1,8 @@
 
 import React, { useState, useEffect, useRef } from 'react';
-import techImg from "../assets/images/tech.jpg";
-import aviationImg from "../assets/images/aviation.jpg";
-import logoImg from "../assets/images/future-fly-logo.jpg";
+import techImg from "./assets/images/tech_developer_glowing_1781353525136.jpg";
+import aviationImg from "./assets/images/aviation_crew_smiling_1781353542470.jpg";
+//import logoImg from "../assets/images/future-fly-logo.jpg";
 import { 
   Plane, Cpu, Star, Database, Code, Mail, Phone, MapPin, 
   Building, GraduationCap, Award, Briefcase, Users, UsersRound, 
